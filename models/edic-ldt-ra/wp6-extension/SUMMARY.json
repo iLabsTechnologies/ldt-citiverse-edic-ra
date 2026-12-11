@@ -1,7 +1,7 @@
 {
-  "dct_type_fix": 51,
-  "stamp": "20261210T183602Z",
-  "catalogue": "edic_catalogue_wp6_extension_v2_1.csv",
+  "dct_type_fix": 52,
+  "stamp": "20261211T231651Z",
+  "catalogue": "edic_catalogue_wp6_extension_v2_2.csv",
   "puri_base": "https://ilabs.ai/id/edic-ldt/abb/",
   "generated": {
     "added_abbs": [
@@ -57,7 +57,8 @@
       "DIIP v5 (FIDES community profile)",
       "OAuth 2.0 private_key_jwt client authentication (RFC 7523)",
       "Credential offer protection (PIN block and manual review)",
-      "ISO 23795-1:2022 and EN ISO 14083:2023"
+      "ISO 23795-1:2022 and EN ISO 14083:2023",
+      "LDT4SSC impact-claim presentation (TR1 3.3.2)"
     ],
     "added_sbbs": [
       "EU LDT Marketplace MAR-1.0.1",
@@ -77,7 +78,8 @@
       "Marketplace impact-claim verification (POST /api/v1/impact-claims)",
       "FHC QA Keycloak (order authentication)",
       "LDT4SSC CO2 Token Issuer prototype (co2-token-issuer.ldt4ssc.tech)",
-      "itb.ilabs.ai conformity suites C1-C3 (EUDI ARF and Business Wallet)"
+      "itb.ilabs.ai conformity suites C1-C3 (EUDI ARF and Business Wallet)",
+      "iLabs LDT Marketplace Agent (Toolbox agent 1.2.0 + iLabs patches)"
     ],
     "imported_parents": [
       "Digital Business Capability <http://data.europa.eu/dr8/DigitalBusinessCapabilityCapability>",
@@ -110,7 +112,7 @@
       "Delegation of Power <http://data.europa.eu/dr8/egovera/DelegationOfPowerBusinessService>",
       "Interoperability Specification <http://data.europa.eu/dr8/InteroperabilitySpecificationContract>"
     ],
-    "relations": 209,
+    "relations": 219,
     "views": [
       "Legal view",
       "Organisational view",
@@ -158,15 +160,15 @@
     ]
   },
   "stats": {
-    "elements": 101,
-    "relationships": 209,
+    "elements": 103,
+    "relationships": 219,
     "views": 5
   },
   "xsd": {
     "valid": true,
     "error_count": 0,
     "errors": [],
-    "file": "wp6_extension_EDIC_LDT_RA_v2_1_20261210/wp6_extension_EDIC_LDT_RA_v2_1_20261210_exchange.xml"
+    "file": "wp6_extension_EDIC_LDT_RA_v2_2_20261212/wp6_extension_EDIC_LDT_RA_v2_2_20261212_exchange.xml"
   },
   "skipped": [],
   "validations": [
@@ -176,7 +178,7 @@
       "result": "SUCCESS",
       "errors": 0,
       "warnings": 0,
-      "report": "wp6_extension_EDIC_LDT_RA_v2_1_20261210/wp6_extension_EDIC_LDT_RA_v2_1_20261210__ldt_rules.1_0_0__20261210T183559Z.tar.xml"
+      "report": "wp6_extension_EDIC_LDT_RA_v2_2_20261212/wp6_extension_EDIC_LDT_RA_v2_2_20261212__ldt_rules.1_0_0__20261211T231649Z.tar.xml"
     },
     {
       "type": "ldt_schematron.1_0_0",
@@ -184,7 +186,7 @@
       "result": "SUCCESS",
       "errors": 0,
       "warnings": 0,
-      "report": "wp6_extension_EDIC_LDT_RA_v2_1_20261210/wp6_extension_EDIC_LDT_RA_v2_1_20261210_exchange__ldt_schematron.1_0_0__20261210T183559Z.tar.xml"
+      "report": "wp6_extension_EDIC_LDT_RA_v2_2_20261212/wp6_extension_EDIC_LDT_RA_v2_2_20261212_exchange__ldt_schematron.1_0_0__20261211T231649Z.tar.xml"
     },
     {
       "type": "solution_completeness_basic.7_0_0",
@@ -192,7 +194,7 @@
       "result": "SUCCESS",
       "errors": 0,
       "warnings": 0,
-      "report": "wp6_extension_EDIC_LDT_RA_v2_1_20261210/wp6_extension_EDIC_LDT_RA_v2_1_20261210_exchange__solution_completeness_basic.7_0_0__20261210T183559Z.tar.xml",
+      "report": "wp6_extension_EDIC_LDT_RA_v2_2_20261212/wp6_extension_EDIC_LDT_RA_v2_2_20261212_exchange__solution_completeness_basic.7_0_0__20261211T231649Z.tar.xml",
       "fault": null,
       "first_items": []
     },
@@ -202,7 +204,7 @@
       "result": "SUCCESS",
       "errors": 0,
       "warnings": 0,
-      "report": "wp6_extension_EDIC_LDT_RA_v2_1_20261210/wp6_extension_EDIC_LDT_RA_v2_1_20261210_exchange__solution_conformance4.7_0_0__20261210T183601Z.tar.xml",
+      "report": "wp6_extension_EDIC_LDT_RA_v2_2_20261212/wp6_extension_EDIC_LDT_RA_v2_2_20261212_exchange__solution_conformance4.7_0_0__20261211T231650Z.tar.xml",
       "fault": null,
       "first_items": []
     }
